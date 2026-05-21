@@ -1,5 +1,7 @@
 # Go-Gin API Gateway & Centralized Auth Service
 
+![Antigravity](https://img.shields.io/badge/Built_With-Antigravity_v2.0.1-8A2BE2?style=for-the-badge)
+
 Sebuah proyek API Gateway dan Layanan Autentikasi Terpusat yang dibangun menggunakan bahasa pemrograman Go dan framework web Gin. Proyek ini mengimplementasikan sistem manajemen pengguna dasar yang kokoh, dilengkapi dengan integrasi database, mekanisme _hashing_ password yang aman, dan arsitektur token JWT.
 
 ## Fitur Utama
